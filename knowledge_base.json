@@ -1,0 +1,22 @@
+[
+  {
+    "id": "KB-01",
+    "topik": "Pengajuan Cuti Akademik",
+    "isi": "Pengajuan cuti akademik wajib dilakukan maksimal 2 minggu sebelum perkuliahan dimulai melalui portal SIAKAD dengan melampirkan surat permohonan yang disetujui Dosen Wali dan bebas tunggakan UKT."
+  },
+  {
+    "id": "KB-02",
+    "topik": "Batas SKS dan Perwalian",
+    "isi": "Mahasiswa dengan IPK >= 3.00 dapat mengambil maksimal 24 SKS. IPK 2.50 - 2.99 maksimal 21 SKS. Pengisian KRS wajib divalidasi Dosen Wali sesuai jadwal kalender akademik."
+  },
+  {
+    "id": "KB-03",
+    "topik": "Sidang Skripsi dan Tugas Akhir",
+    "isi": "Syarat mendaftar sidang skripsi adalah telah lulus minimal 138 SKS tanpa nilai E, menyerahkan naskah yang telah ditandatangani pembimbing, serta melampirkan sertifikat TOEFL minimal skor 450."
+  },
+  {
+    "id": "KB-04",
+    "topik": "Keringanan atau Cicilan UKT",
+    "isi": "Permohonan cicilan atau penyesuaian UKT diajukan ke Bagian Keuangan paling lambat 10 hari sebelum batas pembayaran dengan melampirkan surat keterangan penghasilan orang tua atau surat keterangan tidak mampu."
+  }
+]
